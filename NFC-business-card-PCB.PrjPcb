@@ -1,0 +1,11 @@
+[Design]
+Version=1.0
+AutoSheetNumbering=1
+
+[Document1]
+DocumentPath=NFC-business-card-PCB\NFC-business-card-PCB\NFC-business-card-PCB.schdoc
+UniqueId=96A6C1B6-76C7-4C02-8929-C1C332538910
+
+[Document2]
+DocumentPath=NFC-business-card-PCB\NFC-business-card-PCB.pcbdoc
+UniqueId=CF7978FC-8FCC-4D11-B4B5-853865A2AA93
